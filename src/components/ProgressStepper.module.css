@@ -1,0 +1,94 @@
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 24px 0 16px;
+}
+
+.stepper[data-variant="results"] {
+  padding: 16px 0;
+}
+
+.stepper[data-variant="results"] .stepWrapper {
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.resultLabel {
+  font-family: var(--font-family);
+  font-size: 12px;
+  color: var(--color-text-dark);
+}
+
+.stepWrapper {
+  display: flex;
+  align-items: center;
+}
+
+.segment {
+  width: 48px;
+  height: 3px;
+  flex-shrink: 0;
+}
+
+.segmentCompleted {
+  background: var(--color-teal);
+}
+
+.segmentFuture {
+  background: #ddd;
+}
+
+.node {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.nodeCompleted {
+  background: var(--color-teal);
+  color: var(--color-text-light);
+  border: none;
+}
+
+.nodeCurrent {
+  background: var(--color-teal);
+  color: var(--color-text-light);
+  border: none;
+}
+
+.nodeFuture {
+  background: var(--color-card-light);
+  color: var(--color-text-muted);
+  border: 2px solid #ddd;
+}
+
+.nodeIncorrect {
+  background: var(--color-card-light);
+  color: var(--color-teal);
+  border: 2px solid var(--color-teal);
+}
+
+.cross {
+  font-size: 16px;
+  line-height: 1;
+  color: var(--color-teal);
+}
+
+.check {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.number {
+  line-height: 1;
+}

@@ -1,0 +1,99 @@
+.appLayout {
+  width: 100%;
+  max-width: var(--card-max-width);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.cardStage {
+  width: 100%;
+}
+
+.cardStageLight {
+  background: var(--color-card-light);
+}
+
+.inner {
+  padding: 48px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+}
+
+.heading {
+  font-family: var(--font-family);
+  font-weight: 900;
+  font-size: 32px;
+  color: var(--color-text-dark);
+  margin: 0 0 8px 0;
+}
+
+.subtext {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 15px;
+  color: #666666;
+  margin: 0 0 24px 0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.input {
+  width: 400px;
+  max-width: 100%;
+  height: 52px;
+  border-radius: 12px;
+  border: 1.5px solid #c0d8ea;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  padding: 0 20px;
+  color: var(--color-text-dark);
+}
+
+.input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-teal);
+}
+
+.button {
+  padding: 14px 32px;
+  border-radius: 50px;
+  border: none;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 16px;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+}
+
+.buttonMuted {
+  background: var(--color-teal-muted);
+  color: var(--color-text-light);
+}
+
+.buttonActive {
+  background: #1a6fa8;
+  color: var(--color-text-light);
+}
+
+.buttonActive:hover:not(:disabled) {
+  filter: brightness(1.05);
+}

@@ -1,0 +1,122 @@
+.appLayout {
+  width: 100%;
+  max-width: var(--card-max-width);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.cardStage {
+  width: 100%;
+  position: relative;
+  min-height: 620px;
+  overflow: hidden;
+}
+
+.bgVideo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  z-index: 0;
+}
+
+/* Layer 1: black at 75% opacity */
+.overlayBlack {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.50);
+  z-index: 1;
+  border-radius: 10px;
+}
+
+/* Layer 2: brand blue at 15% opacity, on top of black */
+.overlayBlue {
+  position: absolute;
+  inset: 0;
+  background: rgba(4, 116, 186, 0.25);
+  z-index: 2;
+  border-radius: 10px;
+}
+
+.content {
+  position: relative;
+  z-index: 3;
+  padding: 40px;
+  min-height: 520px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto minmax(140px, 1fr) auto;
+  grid-template-areas:
+    "title tagline"
+    ". ."
+    "caption cta";
+  gap: 16px;
+  align-content: start;
+}
+
+.title {
+  grid-area: title;
+  font-family: var(--font-family);
+  font-weight: 900;
+  font-size: clamp(80px, 12vw, 140px);
+  line-height: 0.95;
+  color: var(--color-text-light);
+  margin: 0;
+  letter-spacing: 0;
+}
+
+.tagline {
+  grid-area: tagline;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  color: var(--color-text-light);
+  margin: 0;
+  line-height: 1.5;
+  align-self: start;
+  text-align: right;
+}
+
+.tagline p {
+  margin: 0 0 4px 0;
+}
+
+.caption {
+  grid-area: caption;
+  font-family: var(--font-family);
+  font-weight: 300;
+  font-size: 14px;
+  color: var(--color-text-light);
+  margin: 0;
+  margin-top: 210px;
+  align-self: end;
+}
+
+.cta {
+  grid-area: cta;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 40px;
+  border-radius: 50px;
+  border: none;
+  background: var(--color-text-light);
+  color: var(--color-teal);
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 18px;
+  cursor: pointer;
+  align-self: end;
+  justify-self: end;
+  margin-top: 24px;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.cta:hover {
+  opacity: 0.95;
+  transform: translateY(-8px);
+}

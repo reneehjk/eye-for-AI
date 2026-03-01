@@ -1,0 +1,27 @@
+.wrapper {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.progressArc {
+  transition: stroke-dashoffset 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.label {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 22px;
+  color: #ffffff;
+  position: relative;
+  z-index: 1;
+}

@@ -1,0 +1,26 @@
+.scoreWrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+
+.digit {
+  font-family: var(--font-family);
+  font-weight: 900;
+  font-size: 64px;
+  line-height: 1;
+  display: inline-block;
+  min-width: 44px;
+  text-align: center;
+  transition: color 0.1s ease;
+}
+
+.cycling {
+  color: #a8c4d4;
+}
+
+.locked {
+  color: #111111;
+}

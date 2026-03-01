@@ -1,0 +1,223 @@
+.appLayout {
+  width: 100%;
+  max-width: var(--card-max-width);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.cardStage {
+  width: 100%;
+}
+
+.cardStageLight {
+  background: var(--color-card-light);
+}
+
+.inner {
+  padding: 40px 32px 32px;
+}
+
+.heading {
+  font-family: var(--font-family);
+  font-weight: 900;
+  font-size: 36px;
+  color: var(--color-text-dark);
+  margin: 0 0 8px 0;
+  
+}
+
+.subtext {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  color: var(--color-text-muted);
+  margin: 0 0 32px 0;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 20px;
+  
+}
+
+.card {
+  border-radius: 16px;
+  padding: 20px;
+  border: none;
+  min-height: 0;
+}
+
+.card:nth-child(2) {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardDark {
+  background: #b8d4e8;
+}
+
+.compareCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.compareCard .percentileText {
+  margin-top: 12px;
+}
+
+.cardLight {
+  background: #ddeef8;
+}
+
+.cardMedium {
+  background: #c8dff0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.cardLabel {
+  display: block;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--color-text-dark);
+  margin-bottom: 12px;
+}
+
+.percentileText {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--color-text-dark);
+  text-align: center;
+  margin: 0;
+}
+
+.scoreNumber,
+.rankNumber {
+  font-family: var(--font-family);
+  font-weight: 900;
+  font-size: 64px;
+  color: var(--color-text-dark);
+  margin: 0;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-height: 100px;
+}
+
+.leaderboardLink {
+  display: block;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--color-text-dark);
+  text-align: center;
+  margin-top: 12px;
+  text-decoration: none;
+}
+
+.leaderboardLink:hover {
+  text-decoration: underline;
+}
+
+.avgTimeRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.avgTimeRow .cardLabel {
+  margin-bottom: 0;
+}
+
+.avgTimeValue {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 24px;
+  color: var(--color-text-dark);
+}
+
+/* Grid: first row three equal; second row wide + narrow */
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 20px;
+}
+
+.card:nth-child(1) {
+  grid-column: 1;
+}
+
+.card:nth-child(2) {
+  grid-column: 2;
+}
+
+.card:nth-child(3) {
+  grid-column: 3;
+}
+
+.bottomRow {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 16px;
+  min-width: 0;
+}
+
+.statCard {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.statCard:first-child {
+  flex: 7;
+}
+
+.correctAnswersCard {
+  display: flex;
+  flex-direction: column;
+  flex: 5;
+  min-width: 0px;
+  min-height: 300px;
+}
+
+.correctAnswersCardInner {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media (min-width: 768px) {
+  .statsGrid {
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: auto auto;
+  }
+
+  .card:nth-child(1),
+  .card:nth-child(2),
+  .card:nth-child(3) {
+    grid-column: span 4;
+  }
+}
